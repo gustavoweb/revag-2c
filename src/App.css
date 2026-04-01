@@ -1,0 +1,16 @@
+main{
+  width: 100%;
+  height: 100vh;
+  float: left;
+  background: #ccc;
+}
+section{
+  width: 100%;
+  height: 70vh;
+  background: #9bfffd;
+}
+footer{
+  width: 100%;
+  height: 30vh;
+  background: #ffa4fc;
+}
