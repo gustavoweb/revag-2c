@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import './App.css'
+import logoGta from './assets/logo-gta.svg'
 
 export default function App() {
 
@@ -7,7 +8,7 @@ export default function App() {
     <>
       <main>
         <section>
-          <img src="" alt="" />
+          <img src={logoGta} alt="" />
         </section>
 
         <footer>
