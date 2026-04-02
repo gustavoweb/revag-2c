@@ -35,7 +35,7 @@ footer small{
   float: left;
   margin-left: 5%;
   margin-top: 2vh;
-  background: red;
+  /* background: red; */
 }
 .rs{
   width: 25%;
@@ -46,4 +46,12 @@ footer small{
   margin-left: 6.6%;
   margin-top: 2vh;
   border-radius: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.icone{
+  width: 50%;
+  height: auto;
+  color: #ff7ee5;
 }

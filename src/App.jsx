@@ -15,9 +15,9 @@ export default function App() {
         <footer>
           <small>@2026 ag2cti.com</small>
           <div id="social">
-            <div className="rs"><Joystick /></div>
-            <div className="rs"><Gamepad2 /></div>
-            <div className="rs"><GamepadDirectional /></div>
+            <div className="rs"><Joystick className='icone'/></div>
+            <div className="rs"><Gamepad2 className='icone'/></div>
+            <div className="rs"><GamepadDirectional className='icone'/></div>
           </div>
         </footer>
       </main>
